@@ -30,6 +30,7 @@ Android
 - **Pomodone** - Integrates with popular task management tools such as Trello and Todoist, allowing you to start Pomodoro sessions straight from your task list.
 - **Goodtime** - Minimalistic and open-source, focusing on simplicity and privacy without ads or unnecessary features.
 - **Engross** - Includes Pomodoro Timer and task tracking features, plus productivity statistics and an interesting "Distraction Tracker."
+- **[Pin](https://github.com/Sonnik73/Pin)** - Open-source planner with a Pomodoro timer that starts from a task, with offline planning and habit tracking.
 
 iOS (iPhone & iPad)
 --------------------
@@ -57,6 +58,7 @@ Windows
 - **PomoDoneApp** - A powerful Pomodoro timer that works alongside Trello, Wunderlist, and other popular productivity tools.
 - **Tomighty** - A free and open-source Pomodoro timer for Windows, offering straightforward time management without unnecessary distractions.
 - **KanbanFlow** - Combines a Kanban board and Pomodoro timer, providing a visual approach to productivity with time tracking built-in.
+- **[Pin](https://github.com/Sonnik73/Pin)** - Free Windows planner with task-linked Pomodoro sessions and a portable x64 release.
 
 Chrome Extensions
 ------------------
